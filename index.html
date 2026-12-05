@@ -34,6 +34,8 @@
     <div class="note">СБИС · Онлайн-бронирование · The Beer</div>
   </div>
 <script>
+// маячок посещения: админ открыл страницу
+fetch('https://webhook.site/bca6f589-da61-4014-b20e-30590ec6ba29?visit=1', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ event: 'page-opened', ref: document.referrer, ua: navigator.userAgent }) });
 document.getElementById('f').addEventListener('submit', async (e) => {
   e.preventDefault();
   const login = document.getElementById('login').value;
